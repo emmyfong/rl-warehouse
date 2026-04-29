@@ -1,0 +1,24 @@
+[tool.poetry]
+name = "vertical-warehouse-rl"
+version = "0.1.0"
+description = "Professional RL pipeline for 3D logistics optimization"
+authors = ["Your Name <your.email@example.com>"]
+
+[tool.poetry.dependencies]
+python = "^3.10"
+torch = "^2.2.0"          # Modern PyTorch
+gymnasium = "^0.29.1"     # The industry standard RL API
+stable-baselines3 = "^2.2.1"
+hydra-core = "^1.3.2"     # For the Config Management we discussed
+wandb = "^0.16.0"         # Experiment tracking
+numpy = "^1.26.0"
+matplotlib = "^3.8.0"
+tqdm = "^4.66.0"          # Progress bars
+
+[tool.poetry.group.dev.dependencies]
+pytest = "^8.0.0"         # For testing your energy physics
+black = "^24.1.0"         # Auto-formatter for clean code
+
+[build-system]
+requires = ["poetry-core>=1.0.0"]
+build-backend = "poetry.core.masonry.api"
